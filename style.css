@@ -186,8 +186,8 @@
     align-items: center;
 }
 .footer-logo {
-    width: 200px;
-    height: auto;
+    width: 100%;
+    height: 150px;
     object-fit: contain;
     display: block;
 }
@@ -195,7 +195,7 @@
     background: #08070d;
     color: #ffffff;
     padding: 35px 6%;
-    display: flex;
+    display: 20px 0;
     flex-direction: column;
     align-items: center;
     justify-content: center;
